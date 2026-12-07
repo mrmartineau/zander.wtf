@@ -372,6 +372,7 @@ I moved to Obsidian a while back and haven't looked back.
 - [Granola](https://www.granola.ai/): AI meeting notes. It transcribes calls and turns my rough notes into something actually useful afterwards.
 - [Vorssaint](https://vorssaint.com/): A free, open-source menu bar app with hundreds of useful tools. You install only the ones you want. It replaced Vivid for me, because it also does extra brightness on XDR displays.
 - [MacShot](https://macshot.io/): A free, open-source app for screenshots and screen recordings, with annotation, blur, scrolling capture and text extraction built in.
+- [Scrawl](https://scrawl.kitlangton.com/): I use it next to MacShot. I capture my screen and say the changes I want out loud, then give the result to my coding agent.
 - [System Stats](https://www.system-stats.com/): Real-time monitoring for my machines, containers and endpoints on a single dashboard.
 - [CaskHub](https://caskhub.app/) and [Homebrew's official Mac app](https://github.com/Homebrew/BrewUI): I use these to manage my apps and Homebrew formulae, so I don't need the terminal for it.
 - [AudioSwitcher](https://apps.apple.com/app/audioswitcher/id561712678): A menu bar app for quickly switching between all available input and output devices.
