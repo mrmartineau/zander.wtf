@@ -44,7 +44,6 @@
     "color-hash": "^2.0.2",
     "fetch-readme": "^1.0.0",
     "figlet": "^1.12.0",
-    "letterboxd": "^3.1.1",
     "markdown-it": "^15.0.3",
     "marked": "^18.2.0",
     "rehype-external-links": "^3.0.0",
