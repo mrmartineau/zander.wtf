@@ -3,6 +3,7 @@
   "type": "module",
   "version": "0.0.1",
   "scripts": {
+    "setup:local": "for f in .env .dev.vars; do [ -f $f ] || cp \"$(git rev-parse --path-format=absolute --git-common-dir)/../$f\" . || exit 1; done; wrangler types && wrangler d1 migrations apply zander-wtf-reactions --local && pnpm search:index",
     "dev": "wrangler types && portless zander astro dev",
     "start": "wrangler types && astro dev",
     "build": "wrangler types && astro build",

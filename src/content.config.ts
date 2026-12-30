@@ -96,6 +96,8 @@ const projects = defineCollection({
       .default('active'),
     type: z.enum([
       'ios-app',
+      'mac-app',
+      'game',
       'app',
       'package',
       'astro-package',
