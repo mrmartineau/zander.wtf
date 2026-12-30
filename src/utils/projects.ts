@@ -4,6 +4,8 @@ type ProjectType = CollectionEntry<'projects'>['data']['type'];
 
 const kinds: Record<ProjectType, string> = {
   'ios-app': 'iPhone app',
+  'mac-app': 'Mac app',
+  game: 'Game',
   app: 'Web app',
   package: 'Package',
   'astro-package': 'Astro package',
