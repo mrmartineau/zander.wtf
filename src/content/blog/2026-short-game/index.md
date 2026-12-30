@@ -9,7 +9,6 @@ tags:
   - threejs
   - solidjs
   - cloudflare
-opengraphImage: short-game.jpg
 ---
 
 I've spent most of my time over the past few weeks making a golf game. It's called [Short Game](https://golf.zander.wtf), it's free, and there's a new course to play in your browser every day. [Go and play today's](https://golf.zander.wtf), then come back and read this.
